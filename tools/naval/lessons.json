@@ -1,0 +1,167 @@
+[
+  {
+    "n": 1,
+    "title": ["Code and media", "are leverage."],
+    "quote": "Code and media are permissionless leverage. They're the leverage behind the newly rich.",
+    "attr": "Naval Ravikant",
+    "meaning": "Make it once, and it keeps working for you while you sleep.",
+    "s2": { "head": ["Make it once.", "Use it forever."], "kind": "hub", "center": "Your work", "outs": ["Code", "Video", "Podcast", "Book", "Post"], "body": "One piece of media can reach millions at zero extra cost." },
+    "s3": { "head": ["Stop renting", "out your hours."], "kind": "versus", "bad": "Trade hours for money", "good": "Build once, earn often", "body": "Hours run out. Media and code keep compounding." },
+    "do": ["Pick one asset to build this month", "Make it work without you", "Publish it under your name"],
+    "hook": "Naval on distribution, Lesson 1: Code and media are permissionless leverage. Build once, and it works while you sleep. 30s ↓"
+  },
+  {
+    "n": 2,
+    "title": ["Nobody has to", "say yes."],
+    "quote": "Labor and capital need someone's permission. Media doesn't.",
+    "attr": "Naval, paraphrased",
+    "meaning": "Writing, tweets, podcasts and videos need no gatekeeper.",
+    "s2": { "head": ["Three kinds", "of leverage."], "kind": "cards3", "items": ["Labor: someone must hire you", "Capital: someone must fund you", "Media: you just hit publish"], "body": "Only one of them is open to anyone, today." },
+    "s3": { "head": ["Stop waiting", "for a yes."], "kind": "versus", "bad": "Wait for a boss or investor", "good": "Hit publish today", "body": "Your first post needs zero approvals." },
+    "do": ["Write one post today", "Record one short video", "Publish without asking anyone"],
+    "hook": "Naval on distribution, Lesson 2: Labor and capital need permission. Media doesn't. Nobody has to say yes. 30s ↓"
+  },
+  {
+    "n": 3,
+    "title": ["Can't code?", "Write and record."],
+    "quote": "If you can't code, write books and blogs, record videos and podcasts.",
+    "attr": "Naval Ravikant",
+    "meaning": "Media is the leverage anyone can use, starting today.",
+    "s2": { "head": ["Four ways", "to publish."], "kind": "hub", "center": "You", "outs": ["Books", "Blogs", "Videos", "Podcasts"], "body": "Pick the one that fits you and start there." },
+    "s3": { "head": ["The barrier", "is gone."], "kind": "versus", "bad": "Studio, crew and budget", "good": "A mic and a laptop", "body": "A cheap microphone and a laptop is enough to begin." },
+    "do": ["Choose one format", "Use the gear you already own", "Publish your first piece this week"],
+    "hook": "Naval on distribution, Lesson 3: Can't code? Write books and blogs, record videos and podcasts. A mic and a laptop is enough. 30s ↓"
+  },
+  {
+    "n": 4,
+    "title": ["The internet", "reaches everyone."],
+    "quote": "The internet connects every human to every other human.",
+    "attr": "Naval, paraphrased",
+    "meaning": "Your audience exists. Distance no longer stops you finding them.",
+    "s2": { "head": ["Your people are", "spread out."], "kind": "hub", "center": "You", "outs": ["Tokyo", "Lagos", "Austin", "Berlin", "Lima"], "body": "One post can reach the right person on any continent." },
+    "s3": { "head": ["Think global,", "not local."], "kind": "versus", "bad": "The people in your town", "good": "Everyone online", "body": "Your niche is tiny locally and huge worldwide." },
+    "do": ["Write for your ideal viewer", "Ignore where they live", "Post where they already hang out"],
+    "hook": "Naval on distribution, Lesson 4: The internet connects every human to every other human. Your audience is out there. 30s ↓"
+  },
+  {
+    "n": 5,
+    "title": ["Scale your", "niche obsession."],
+    "quote": "You don't need a billion users. You need the people who are like you.",
+    "attr": "Naval, paraphrased",
+    "meaning": "A small, passionate audience is enough to build on.",
+    "s2": { "head": ["Your people", "already exist."], "kind": "bignum", "to": 50000, "label": "passionate people like you", "body": "Find them, and they'll find each other through you." },
+    "s3": { "head": ["Narrow wins.", "Broad loses."], "kind": "target", "rings": ["Everyone", "Your niche", "Your 50,000"], "body": "Go deep for a few, not shallow for everyone." },
+    "do": ["Name your obsession", "Make content only fans would love", "Go deeper, not wider"],
+    "hook": "Naval on distribution, Lesson 5: You don't need a billion users. 50,000 passionate people like you are already out there. 30s ↓"
+  },
+  {
+    "n": 6,
+    "title": ["Escape the", "competition."],
+    "quote": "Escape competition through authenticity.",
+    "attr": "Naval Ravikant",
+    "meaning": "Build something that's an extension of who you are.",
+    "s2": { "head": ["Where they overlap,", "only you exist."], "kind": "venn", "a": "Your interests", "b": "Your skills", "c": "Only you", "body": "Nobody can out-compete you at being you." },
+    "s3": { "head": ["Who competes", "with Joe Rogan?"], "kind": "versus", "bad": "Copy what's trending", "good": "Be the only option", "body": "When the product is you, there is no rival." },
+    "do": ["List what makes you different", "Stop copying top creators", "Lead with your real voice"],
+    "hook": "Naval on distribution, Lesson 6: Escape competition through authenticity. Who's going to compete with Joe Rogan? 30s ↓"
+  },
+  {
+    "n": 7,
+    "title": ["Your brand is", "who you are."],
+    "quote": "You're not going to build a brand simply because you want to.",
+    "attr": "Naval, paraphrased",
+    "meaning": "A real brand is an authentic expression of who you are.",
+    "s2": { "head": ["Brands grow", "out of you."], "kind": "flow", "steps": ["Who you are", "What you share", "Your brand"], "body": "Share what you genuinely care about. The brand follows." },
+    "s3": { "head": ["People can", "smell a fake."], "kind": "versus", "bad": "Invent a persona", "good": "Share what you love", "body": "An act wears out. The real you never does." },
+    "do": ["Write down what you truly care about", "Post about it in your own words", "Drop anything that feels forced"],
+    "hook": "Naval on distribution, Lesson 7: You can't build a brand just because you want to. It's who you already are. 30s ↓"
+  },
+  {
+    "n": 8,
+    "title": ["Use the medium", "you're good at."],
+    "quote": "If you're good at Twitter, get on Twitter. If you speak well, start a podcast.",
+    "attr": "Naval, paraphrased",
+    "meaning": "Play to your natural strength, not the trendiest platform.",
+    "s2": { "head": ["Match the medium", "to your skill."], "kind": "cards3", "items": ["Good writer? Blog or tweet", "Good talker? Start a podcast", "Good on camera? Make video"], "body": "Your best medium is the one that feels easy to you." },
+    "s3": { "head": ["One medium,", "done well."], "kind": "versus", "bad": "Be everywhere, badly", "good": "Win one medium first", "body": "Master one channel before you add a second." },
+    "do": ["Name your strongest skill", "Pick the matching platform", "Post there for 90 days"],
+    "hook": "Naval on distribution, Lesson 8: Good at Twitter? Get on Twitter. Good at talking? Start a podcast. Use the medium you're good at. 30s ↓"
+  },
+  {
+    "n": 9,
+    "title": ["Learn to sell.", "Learn to build."],
+    "quote": "Learn to sell. Learn to build. If you can do both, you will be unstoppable.",
+    "attr": "Naval Ravikant",
+    "meaning": "Building makes the thing. Selling gets it to people.",
+    "s2": { "head": ["Both skills", "together win."], "kind": "venn", "a": "Build", "b": "Sell", "c": "Unstoppable", "body": "Most people only learn one. Learn both." },
+    "s3": { "head": ["Selling is", "distribution."], "kind": "cards3", "items": ["Marketing", "Communicating clearly", "PR and getting attention"], "body": "If nobody hears about it, it doesn't matter how good it is." },
+    "do": ["Build one small thing", "Write about it in public", "Ask people to try it"],
+    "hook": "Naval on distribution, Lesson 9: Learn to sell. Learn to build. If you can do both, you will be unstoppable. 30s ↓"
+  },
+  {
+    "n": 10,
+    "title": ["Productize", "yourself."],
+    "quote": "Productize yourself.",
+    "attr": "Naval Ravikant",
+    "meaning": "Turn what makes you unique into something that scales.",
+    "s2": { "head": ["The four", "ingredients."], "kind": "flow", "steps": ["Knowledge", "Leverage", "Uniqueness", "Accountability"], "body": "Combine all four and you become the product." },
+    "s3": { "head": ["His podcast", "is the product."], "kind": "versus", "bad": "Trade time for a paycheck", "good": "Package what you know", "body": "Naval's podcast is him, productized and scaled." },
+    "do": ["List what you know that others want", "Package it as a post or video", "Put your name on it"],
+    "hook": "Naval on distribution, Lesson 10: Productize yourself. Knowledge, leverage, uniqueness and accountability. 30s ↓"
+  },
+  {
+    "n": 11,
+    "title": ["Risk it under", "your own name."],
+    "quote": "Embrace accountability, and take business risks under your own name.",
+    "attr": "Naval Ravikant",
+    "meaning": "Singular, public, risky brands get rewarded.",
+    "s2": { "head": ["Accountability", "earns trust."], "kind": "bars2", "a": "Anonymous", "aw": "Low", "av": 0.32, "b": "Your name", "bw": "High", "bv": 1.0, "body": "People back the person who puts their name on the line." },
+    "s3": { "head": ["Show up", "as yourself."], "kind": "versus", "bad": "Hide behind a logo", "good": "Put your face on it", "body": "You take the risk, so you also get the credit." },
+    "do": ["Sign your work with your name", "Share your wins and misses", "Own your mistakes in public"],
+    "hook": "Naval on distribution, Lesson 11: Embrace accountability and take business risks under your own name. 30s ↓"
+  },
+  {
+    "n": 12,
+    "title": ["Give them what", "they want."],
+    "quote": "Give society what it wants but does not yet know how to get. At scale.",
+    "attr": "Naval Ravikant",
+    "meaning": "Find a need people can't yet fill, then fill it for many.",
+    "s2": { "head": ["Spot it. Solve it.", "Scale it."], "kind": "flow", "steps": ["Spot the need", "Solve it", "Deliver at scale"], "body": "The money is in solving it for many people at once." },
+    "s3": { "head": ["Media delivers", "it at scale."], "kind": "hub", "center": "1 answer", "outs": ["Short", "Reel", "Thread", "Podcast", "Email"], "body": "One good answer, shared everywhere, reaches millions." },
+    "do": ["Collect questions people keep asking", "Answer one in a short video", "Repost it on every platform"],
+    "hook": "Naval on distribution, Lesson 12: Give society what it wants but doesn't yet know how to get. At scale. 30s ↓"
+  },
+  {
+    "n": 13,
+    "title": ["New fortunes run", "on media + code."],
+    "quote": "You can create software and media that works for you while you sleep.",
+    "attr": "Naval Ravikant",
+    "meaning": "Rogan and the tech founders built on leverage they owned.",
+    "s2": { "head": ["Who owns", "the channel?"], "kind": "versus", "bad": "Old TV: their airwaves", "good": "Today: your channel", "body": "Old TV was someone else's leverage. Now you can own it." },
+    "s3": { "head": ["Who's using", "this leverage."], "kind": "cards3", "items": ["Podcasters", "Tech founders", "Solo creators like you"], "body": "Different people, same playbook: own your distribution." },
+    "do": ["Build an audience you own", "Start an email list", "Post on a steady schedule"],
+    "hook": "Naval on distribution, Lesson 13: New fortunes are built on media and code. Old TV was someone else's leverage. 30s ↓"
+  },
+  {
+    "n": 14,
+    "title": ["Everyone is a", "broadcaster."],
+    "quote": "Permissionless leverage is just too good.",
+    "attr": "Naval, paraphrased",
+    "meaning": "Anyone can broadcast now, so the bar is excellence.",
+    "s2": { "head": ["The airwaves", "are crowded."], "kind": "gapgrid", "crowded": "Average posts", "gap": "Excellent work", "body": "Millions post every day. Only excellent work stands out." },
+    "s3": { "head": ["Better beats", "more."], "kind": "versus", "bad": "Post more noise", "good": "Post fewer, better pieces", "body": "One great piece outlasts a hundred average ones." },
+    "do": ["Study the best in your niche", "Raise your quality bar", "Cut anything that's just filler"],
+    "hook": "Naval on distribution, Lesson 14: Everyone can be a broadcaster now. The airwaves are crowded, so be excellent. 30s ↓"
+  },
+  {
+    "n": 15,
+    "title": ["Be the best at", "what you do."],
+    "quote": "Become the best in the world at what you do. Keep redefining what you do until this is true.",
+    "attr": "Naval Ravikant",
+    "meaning": "Narrow your definition until you're number one.",
+    "s2": { "head": ["Narrow until", "you're #1."], "kind": "target", "rings": ["Everyone", "Your niche", "Best at it"], "body": "Redefine the game until you're the only one winning it." },
+    "s3": { "head": ["Keep", "redefining."], "kind": "loop", "steps": ["Redefine", "Create", "Lead"], "body": "Then your work keeps earning while you sleep." },
+    "do": ["Define what you could be best at", "Narrow it if you're not #1 yet", "Repeat until it's true"],
+    "hook": "Naval on distribution, Lesson 15: Become the best in the world at what you do. Keep redefining what you do until it's true. 30s ↓"
+  }
+]

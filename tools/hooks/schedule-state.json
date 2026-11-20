@@ -1,0 +1,98 @@
+{
+  "note": "Blotato schedule state for the 'Why does this hook work?' series. Accounts: X 13232, YT 28636, Threads 4887, IG 33073, TikTok 42326. Hooks 7-10 deferred until the queue (cap 200) drains; slots shown are targets, re-verify they're free before booking.",
+  "mediaBase": "https://database.blotato.io/storage/v1/object/public/public_media/5482460a-9e44-4f41-82eb-4745944e6027/",
+  "videos": {
+    "1": {
+      "media": "f5ee1cc9-c46c-4883-810c-d81688e3e794.mp4",
+      "slot": "2026-11-30T18:00:00Z",
+      "status": "scheduled",
+      "postSubmissionIds_x_yt_threads_ig_tt": [
+        "5d922792-9c57-441e-8741-0ad7a77856b6",
+        "9fb495bc-01b8-4929-a76e-012bc95cc70a",
+        "46a7bf9a-63ae-4d12-a541-ff592c81c70f",
+        "f4b89348-7eef-4dda-a1a7-56b592242401",
+        "90f2fe68-9a8a-44ae-a68b-375d055bfb5b"
+      ]
+    },
+    "2": {
+      "media": "a0dd375a-fe32-4fbf-b08f-9276df1dc248.mp4",
+      "slot": "2026-11-30T22:00:00Z",
+      "status": "scheduled",
+      "postSubmissionIds_x_yt_threads_ig_tt": [
+        "3a0eeef2-6678-4d5f-9030-f4fa6defb456",
+        "6696ab80-4d93-436d-a05e-7251addbdd07",
+        "4dfb3e53-7438-4e7f-a31f-ede32e6f28ec",
+        "86423cef-8a47-446e-a06d-fce22458590f",
+        "93134b82-6c9a-4281-8f4d-2f3b92bf5218"
+      ]
+    },
+    "3": {
+      "media": "714afc3e-fa9e-4c57-8d9b-8da10a3aaa92.mp4",
+      "slot": "2026-12-01T14:00:00Z",
+      "status": "scheduled",
+      "postSubmissionIds_x_yt_threads_ig_tt": [
+        "e88f9a0d-84d0-4215-99e9-0ecc6aac227f",
+        "89ba98a3-6ec3-456c-8d00-fab3d348e1cd",
+        "c5813359-262a-48a8-b8f7-df5f061d05a9",
+        "67f733df-6534-4fcb-aadb-482e578becc6",
+        "97a04d85-d925-46cd-b37a-d9a024d0b85c"
+      ]
+    },
+    "4": {
+      "media": "462fcf08-3432-4cd3-a555-9b0dbb43d7eb.mp4",
+      "slot": "2026-12-01T18:00:00Z",
+      "status": "scheduled",
+      "postSubmissionIds_x_yt_threads_ig_tt": [
+        "c90d03f6-1dbb-460b-bf97-c9dc37408b12",
+        "ac7c47c1-ac06-40ce-8d3e-af24e59b60ff",
+        "3dc71e36-7553-4705-b234-e563f1a83c4a",
+        "a085a3d9-0100-4fdb-acd0-7fe9186427bf",
+        "f1a2abbc-1412-40f1-9b75-2da171f88f81"
+      ]
+    },
+    "5": {
+      "media": "55943c21-b374-4f53-8d97-954a02a28a94.mp4",
+      "slot": "2026-12-01T22:00:00Z",
+      "status": "scheduled",
+      "postSubmissionIds_x_yt_threads_ig_tt": [
+        "c27a8ce5-b034-41b8-a0c3-f5d8156c5d83",
+        "1dbb598f-6894-4a5f-8bf4-ff4543d17a15",
+        "a34f8a74-7109-4b18-934c-4d0cdbc68a71",
+        "f136f024-8ed7-4e58-9ec8-1c926d16852a",
+        "5e6c3f0d-bffa-4d4c-a063-2b331159872b"
+      ]
+    },
+    "6": {
+      "media": "5f74c96b-d441-41e2-b4e0-577f6ba90d22.mp4",
+      "slot": "2026-12-02T14:00:00Z",
+      "status": "scheduled",
+      "postSubmissionIds_x_yt_threads_ig_tt": [
+        "b23b5258-ddea-4644-aa8d-ac13d61d4e2f",
+        "30fb83bb-57ff-4ceb-ab2e-aebe6dc0ad8a",
+        "b341facb-1ae4-4039-91bb-e6c644029301",
+        "9099baf2-bd4f-433d-b438-b5972d6d807c",
+        "9e824038-0029-42d7-8f1a-9492f1d720f3"
+      ]
+    },
+    "7": {
+      "media": "7d7394fc-1275-492f-a1ff-11fe770cb5a8.mp4",
+      "slot": "2026-12-02T18:00:00Z",
+      "status": "deferred: 200-post queue cap"
+    },
+    "8": {
+      "media": "d5ba1a7e-245b-4a0c-99f6-01f93797cacc.mp4",
+      "slot": "2026-12-02T22:00:00Z",
+      "status": "deferred: 200-post queue cap"
+    },
+    "9": {
+      "media": "5217a999-b211-489c-a19c-ee80f9ae3690.mp4",
+      "slot": "2026-12-03T14:00:00Z",
+      "status": "deferred: 200-post queue cap"
+    },
+    "10": {
+      "media": "2e274cf9-9a3e-46c6-9b60-ed4aab684711.mp4",
+      "slot": "2026-12-03T18:00:00Z",
+      "status": "deferred: 200-post queue cap"
+    }
+  }
+}
