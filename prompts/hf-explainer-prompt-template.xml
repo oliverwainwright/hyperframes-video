@@ -155,7 +155,7 @@
       <captionRules>
         <rule>Write one short hook caption ("What is X? &lt;one-line value&gt;. 30s ↓"). Re-use across platforms with minor per-platform tweaks.</rule>
         <rule>Instagram: cap hashtags at 5 maximum. Required fields: `mediaType: "reel"`, `shareToFeed: true`.</rule>
-        <rule>YouTube: required fields: `title`, `privacyStatus: "public"`, `shouldNotifySubscribers: true`. Body text becomes the description — include hashtags there.</rule>
+        <rule>YouTube: required fields: `title`, `privacyStatus: "public"`, `shouldNotifySubscribers: true`, `playlistIds: ["PLRo2dbpyPcQE"]` (the "AI Explainer Videos" playlist on TheUnRetiredpreneur). Body text becomes the description — include hashtags there.</rule>
         <rule>TikTok: required fields — `privacyLevel: "PUBLIC_TO_EVERYONE"`, `disabledComments: false`, `disabledDuet: false`, `disabledStitch: false`, `isBrandedContent: false`, `isYourBrand: false`, `isAiGenerated: true`. Also pass `title`.</rule>
         <rule>X (twitter) and Threads: text-only caption — no extra required fields.</rule>
       </captionRules>
